@@ -5,7 +5,7 @@
         {
             "type": "cppbuild",
             "label": "gcc: 生成活动文件（含 -Wall -Wextra）",
-            "command": "E:\\x86_64-8.1.0-release-posix-seh-rt_v6-rev0\\mingw64\\bin\\gcc.exe",
+            "command": "E:\\mingw64\\mingw64\\bin\\gcc.exe",
             "args": [
                 "-fdiagnostics-color=always",
                 "-Wall",
@@ -30,7 +30,7 @@
         {
             "type": "cppbuild",
             "label": "gcc: strlib 测试（strlib.c + test_strlib.c）",
-            "command": "E:\\x86_64-8.1.0-release-posix-seh-rt_v6-rev0\\mingw64\\bin\\gcc.exe",
+            "command": "E:\\mingw64\\mingw64\\bin\\gcc.exe",
             "args": [
                 "-fdiagnostics-color=always",
                 "-Wall",
